@@ -232,5 +232,94 @@
   },
   "previa": "1-1nnen14",
   "fatos": []
+ },
+ {
+  "endereco": "capina-rocada-e-cercas-podem-custar-ate-r-12-7-milhoes",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Capina, roçada e cercas podem custar até R$ 12,7 milhões",
+   "resumo": "O pregão foi publicado em 23/12 e recebe propostas até 18 de janeiro.",
+   "angulo": "É registro de preço, ou seja, um limite. O gasto real vai aparecer nos pedidos feitos ao longo do contrato.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/18314609000109/2026/82",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-18",
+    "texto": "Fim do prazo das propostas para cercamento, roçada e capina.",
+    "url": "https://pncp.gov.br/app/editais/18314609000109/2026/82"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Pregão para capina, roçada e cercas",
+    "url": "https://pncp.gov.br/app/editais/18314609000109/2026/82"
+   }
+  ],
+  "previa": "1-1vbsls3"
+ },
+ {
+  "endereco": "quem-abrir-buraco-na-rua-tera-de-consertar",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Quem abrir buraco na rua terá de consertar",
+   "resumo": "A Lei 4.694 obriga as empresas de água e esgoto a recompor a via depois da obra. Se não fizerem no prazo do aviso, a Prefeitura pode consertar e cobrar material, mão de obra e máquinas.",
+   "angulo": "Em caso de risco, o conserto pode ser imediato. Foto e número do protocolo ajudam o morador a cobrar.",
+   "fonte": "RibeirãodasNeves.net",
+   "url": "https://ribeiraodasneves.net/35-noticias/cidade/12595-nova-lei-obriga-concessionarias-de-agua-e-esgoto-a-recompor-ruas-danificadas-em-ribeirao-das-neves",
+   "data": "2026-12-17"
+  },
+  "edicao_de": "2026-12-25",
+  "situacao": {
+   "projeto": "Conserto de ruas (Lei 4.694/2026)",
+   "texto": "Sancionada e em vigor",
+   "data": "2026-12-17"
+  },
+  "fatos": [],
+  "previa": "1-aoojby"
+ },
+ {
+  "endereco": "cidade-entra-na-divisao-da-reserva-do-fpm-em-2027",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Cidade entra na divisão da reserva do FPM em 2027",
+   "resumo": "Neves é uma das 18 cidades mineiras habilitadas pelo Tribunal de Contas da União. O dinheiro federal ajuda a pagar saúde, educação e obras.",
+   "angulo": "O valor ainda não está definido. Ele depende do que o país arrecadar com Imposto de Renda e IPI durante o ano.",
+   "fonte": "RibeirãodasNeves.net",
+   "url": "https://ribeiraodasneves.net/35-noticias/cidade/12619-ribeirao-das-neves-esta-habilitada-a-receber-recursos-extras-do-fpm-em-2027",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-24",
+    "texto": "Reserva do FPM em 2027",
+    "url": "https://ribeiraodasneves.net/35-noticias/cidade/12619-ribeirao-das-neves-esta-habilitada-a-receber-recursos-extras-do-fpm-em-2027"
+   }
+  ],
+  "previa": "1-qiu53t"
+ },
+ {
+  "endereco": "obras-sao-89-do-que-a-prefeitura-publicou-em-compras",
+  "publicada": "2026-12-25",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Obras são 89% do que a Prefeitura publicou em compras",
+   "resumo": "Foram nove licitações de 5/11 a 25/12, com teto somado de R$ 113,9 milhões. A maior é a manutenção de prédios usados pelo município, um registro de preço.",
+   "porque": "Registro de preço é um limite: o gasto real aparece nos pedidos feitos ao longo do ano. Quatro processos não informam o valor.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18314609000109",
+   "docs": [],
+   "data": "2026-12-25"
+  },
+  "fatos": [],
+  "previa": "1-abdqqx"
  }
 ]
