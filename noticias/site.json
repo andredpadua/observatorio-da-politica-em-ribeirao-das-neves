@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Ribeirão das Neves",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-ribeirao-das-neves/",
+ "de": "de Ribeirão das Neves",
+ "dados": "CIDADE",
+ "materia": "https://sapl.ribeiraodasneves.mg.leg.br/materia/",
+ "veto": "do prefeito",
+ "retirar": true,
+ "ilustracao": "Ilustração de Ribeirão das Neves",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
