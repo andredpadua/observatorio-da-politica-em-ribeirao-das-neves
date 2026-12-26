@@ -312,14 +312,75 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Obras são 89% do que a Prefeitura publicou em compras",
-   "resumo": "Foram nove licitações de 5/11 a 25/12, com teto somado de R$ 113,9 milhões. A maior é a manutenção de prédios usados pelo município, um registro de preço.",
+   "resumo": "Foram nove licitações de 6/11 a 26/12, com teto somado de R$ 113,9 milhões. A maior é a manutenção de prédios usados pelo município, um registro de preço.",
    "porque": "Registro de preço é um limite: o gasto real aparece nos pedidos feitos ao longo do ano. Quatro processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18314609000109",
    "docs": [],
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   "fatos": [],
   "previa": "1-abdqqx"
+ },
+ {
+  "endereco": "cidade-registra-60-mortes-violentas-em-12-meses",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Cidade registra 60 mortes violentas em 12 meses",
+   "resumo": "Foram 58 homicídios e 2 feminicídios de julho de 2025 a junho de 2026, segundo o Mapa da Violência. Minas teve 2.311 mortes no mesmo período.",
+   "angulo": "A cidade responde por 2,6% das mortes do estado, em cálculo do observatório. A queda de 9,4% divulgada para o país usa outro período e não vale como comparação.",
+   "fonte": "RibeirãodasNeves.net",
+   "url": "https://ribeiraodasneves.net/36-noticias/seguranca/12614-mortes-violentas-caem-9-4-no-brasil-em-2026-recorte-municipal-de-ribeirao-das-neves-nao-consta-no-balanco",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-nol4hd"
+ },
+ {
+  "endereco": "saude-licita-manutencao-dos-geradores-de-energia",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Saúde licita manutenção dos geradores de energia",
+   "resumo": "O contrato cobre os geradores do hospital e da UPA, com conserto, peças e óleo, sem o combustível. As propostas vão até 15 de janeiro, às 9h.",
+   "angulo": "Gerador parado quando falta luz põe em risco quem está internado. O valor previsto é sigiloso até o fim da disputa.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/18314609000109/2026/83",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-15",
+    "texto": "Fim do prazo das propostas para a manutenção dos geradores da Saúde.",
+    "url": "https://pncp.gov.br/app/editais/18314609000109/2026/83"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Manutenção dos geradores da Saúde",
+    "url": "https://pncp.gov.br/app/editais/18314609000109/2026/83"
+   }
+  ],
+  "previa": "1-1q2e72d"
+ },
+ {
+  "endereco": "acao-na-br-040-orienta-motociclistas",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ação na BR-040 orienta motociclistas",
+   "resumo": "Prefeitura, Polícia Rodoviária Federal e a concessionária Cristais abordaram motociclistas no trecho da cidade. O foco foi capacete afivelado, velocidade e manutenção da moto.",
+   "angulo": "As ações seguem nas férias, quando o movimento na rodovia aumenta. O balanço de acidentes diria se funcionam.",
+   "fonte": "Prefeitura de Ribeirão das Neves",
+   "url": "https://www.ribeiraodasneves.mg.gov.br/src/pages/noticias/neves-participa-mobilizacao-seguranca-motociclistas-br-040.html",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-9tnn6f"
  }
 ]
