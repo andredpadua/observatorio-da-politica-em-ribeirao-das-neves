@@ -382,5 +382,53 @@
   "edicao_de": "2026-12-26",
   "fatos": [],
   "previa": "1-9tnn6f"
+ },
+ {
+  "endereco": "falta-de-agua-dura-ate-sete-dias-em-bairros-de-neves",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Falta de água dura até sete dias em bairros de Neves",
+   "resumo": "A lista do deputado Vitório Júnior tem Veneza, Metropolitano, Fazenda Castro, Vale da Prata, San Genaro, Rosaneves, Menezes, Girassol, Kátia, Verona e Liberdade. A Copasa previu a volta da água ao longo de sábado (26), com reforço de caminhões-pipa.",
+   "angulo": "A normalização já tinha sido prometida para a manhã de 23/12. Vitório Júnior votou a favor da lei da privatização da Copasa. Ele diz que o problema é de distribuição, não de captação, e que a venda pode ampliar o investimento.",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/politica/2026/12/7559961-cleitinho-e-vitorio-junior-cobram-copasa-por-falta-d-agua-em-neves.html",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-618roe"
+ },
+ {
+  "endereco": "copasa-e-cemig-divergem-sobre-a-falta-de-agua-no-natal",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Copasa e Cemig divergem sobre a falta de água no Natal",
+   "resumo": "A Copasa atribuiu a interrupção à falta de energia. A Cemig disse não ter registro de queda de luz ligada ao caso. Foram afetados Céu Anil, Havaí, Kátia, Luar da Pampulha, Mangueiras, Penha, São José e Sônia.",
+   "angulo": "Sem causa definida, fica difícil cobrar a solução e evitar que se repita em janeiro, mês também quente.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/25/falta-de-agua-atinge-bh-e-ribeirao-das-neves-no-natal-saiba-quais",
+   "data": "2026-12-25"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1p666d3"
+ },
+ {
+  "endereco": "limpeza-urbana-e-67-do-valor-das-compras-publicadas-pela",
+  "publicada": "2026-12-27",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Limpeza urbana é 67% do valor das compras publicadas pela Prefeitura",
+   "resumo": "Foram oito licitações de 7/11 a 27/12, com teto somado de R$ 18,9 milhões. A maior é a de cercamento, roçada e capina, de até R$ 12,7 milhões.",
+   "porque": "Registro de preço é um limite: o gasto real aparece nos pedidos feitos ao longo do ano. Quatro processos não informam o valor.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18314609000109",
+   "docs": [],
+   "data": "2026-12-27"
+  },
+  "fatos": [],
+  "previa": "1-jdn7u2"
  }
 ]
