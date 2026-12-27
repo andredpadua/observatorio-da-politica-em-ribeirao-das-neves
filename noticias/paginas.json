@@ -430,5 +430,28 @@
   },
   "fatos": [],
   "previa": "1-jdn7u2"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-terca-feira",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até terça-feira",
+   "resumo": "Ribeirão das Neves está entre as 787 cidades mineiras com aviso de grande perigo do Inmet. Ele vale até as 23h59 de 29/12, com temperatura 5 °C acima da média.",
+   "angulo": "O calor aperta quando há bairros com falta de água. Guarde água limpa para beber e olhe por idosos e crianças. Emergência médica: 192 (SAMU).",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/minas-gerais/alerta-de-grande-perigo-787-municipios-de-mg-tem-previsao-de-temperaturas-5-c-acima-da-media/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Fim previsto do alerta de onda de calor, às 23h59.",
+    "url": "https://bhaz.com.br/noticias/minas-gerais/alerta-de-grande-perigo-787-municipios-de-mg-tem-previsao-de-temperaturas-5-c-acima-da-media/"
+   }
+  ],
+  "previa": "1-jjve8x"
  }
 ]
