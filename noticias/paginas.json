@@ -421,12 +421,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Limpeza urbana é 67% do valor das compras publicadas pela Prefeitura",
-   "resumo": "Foram oito licitações de 7/11 a 27/12, com teto somado de R$ 18,9 milhões. A maior é a de cercamento, roçada e capina, de até R$ 12,7 milhões.",
+   "resumo": "Foram oito licitações de 9/11 a 29/12, com teto somado de R$ 18,9 milhões. A maior é a de cercamento, roçada e capina, de até R$ 12,7 milhões. Total e percentual são cálculo do observatório.",
    "porque": "Registro de preço é um limite: o gasto real aparece nos pedidos feitos ao longo do ano. Quatro processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18314609000109",
    "docs": [],
-   "data": "2026-12-27"
+   "data": "2026-12-29"
   },
   "fatos": [],
   "previa": "1-jdn7u2"
@@ -524,5 +524,67 @@
   "edicao_de": "2026-12-28",
   "fatos": [],
   "previa": "1-9en4su"
+ },
+ {
+  "endereco": "onibus-metropolitano-sobe-7-88-em-9-de-janeiro",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ônibus metropolitano sobe 7,88% em 9 de janeiro",
+   "resumo": "A tarifa mais comum vai de R$ 8,95 para R$ 9,65. As linhas 6170 (Rosa Neves), 6200 (Neves) e 6260 (Veneza a BH pela BR-040) passam a custar R$ 12,15.",
+   "angulo": "O reajuste é do governo do estado. As linhas que circulam só dentro de Neves têm tarifa própria, de R$ 7,50, definida pela Prefeitura.",
+   "fonte": "Por Dentro de Minas",
+   "url": "https://pordentrodeminas.com.br/noticias/gerais/2026/12/passagens-de-onibus-da-grande-bh-terao-aumento-em-janeiro-veja-novos-valores/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-09",
+    "texto": "Ônibus metropolitanos ficam 7,88% mais caros.",
+    "url": "https://pordentrodeminas.com.br/noticias/gerais/2026/12/passagens-de-onibus-da-grande-bh-terao-aumento-em-janeiro-veja-novos-valores/"
+   }
+  ],
+  "previa": "1-1nwhwpo"
+ },
+ {
+  "endereco": "governador-promete-sancionar-tarifa-zero-aos-domingos",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Governador promete sancionar tarifa zero aos domingos",
+   "resumo": "Mateus Simões (PSD) disse que assina a lei nos próximos dias, antes de deixar o governo, em 6 de janeiro. O projeto também prevê passe livre para estudantes nos ônibus metropolitanos.",
+   "angulo": "A sanção não garante ônibus de graça já. A lei não fixa prazo, o orçamento de 2027 não prevê o gasto e a execução fica para o próximo governo.",
+   "fonte": "Diário do Comércio",
+   "url": "https://diariodocomercio.com.br/politica/mateus-simoes-sanciona-tarifa-zero",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1uzpswk"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-quarta-30",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até quarta (30)",
+   "resumo": "O aviso de grande perigo do Inmet inclui Neves e vale até as 23h59 de quarta-feira.",
+   "angulo": "Com o calor, o consumo de água sobe. Quem está em bairro com falta de água pode registrar o pedido na Copasa, pelo 115, e guardar o protocolo.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/minas-gerais/calor-extremo-centenas-de-cidades-de-minas-ficam-sob-alerta-vermelho-do-inmet-ate-quarta/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-30",
+    "texto": "Fim previsto do alerta de onda de calor, às 23h59.",
+    "url": "https://bhaz.com.br/noticias/minas-gerais/calor-extremo-centenas-de-cidades-de-minas-ficam-sob-alerta-vermelho-do-inmet-ate-quarta/"
+   }
+  ],
+  "previa": "1-1s3gdc6"
  }
 ]
