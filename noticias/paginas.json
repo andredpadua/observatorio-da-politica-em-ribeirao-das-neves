@@ -421,12 +421,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Limpeza urbana é 67% do valor das compras publicadas pela Prefeitura",
-   "resumo": "Foram oito licitações de 9/11 a 29/12, com teto somado de R$ 18,9 milhões. A maior é a de cercamento, roçada e capina, de até R$ 12,7 milhões. Total e percentual são cálculo do observatório.",
+   "resumo": "Foram oito licitações de 10/11 a 30/12, com teto somado de R$ 18,9 milhões. A maior é a de cercamento, roçada e capina, de até R$ 12,7 milhões. Total e percentual são cálculo do observatório.",
    "porque": "Registro de preço é um limite: o gasto real aparece nos pedidos feitos ao longo do ano. Quatro processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18314609000109",
    "docs": [],
-   "data": "2026-12-29"
+   "data": "2026-12-30"
   },
   "fatos": [],
   "previa": "1-jdn7u2"
@@ -586,5 +586,60 @@
    }
   ],
   "previa": "1-1s3gdc6"
+ },
+ {
+  "endereco": "onda-de-calor-deve-chegar-a-7-de-janeiro",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Onda de calor deve chegar a 7 de janeiro",
+   "resumo": "A nova previsão da Climatempo inclui a Grande BH. O ar quente impede chuva em áreas extensas, mas pode haver temporal isolado no fim da tarde e à noite.",
+   "angulo": "A cidade vem de dias com falta de água, e o calor aumenta o consumo. Guardar água para beber e cozinhar ajuda se a torneira secar.",
+   "fonte": "RibeiraoDasNeves.net",
+   "url": "https://ribeiraodasneves.net/35-noticias/cidade/12629-onda-de-calor-deve-avancar-ate-7-de-janeiro-e-mantem-minas-gerais-no-radar",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1hs5njq"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-sabado-2",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até sábado (2)",
+   "resumo": "O Instituto Nacional de Meteorologia ampliou o aviso de grande perigo até as 23h59 de 2 de janeiro. A temperatura fica 5 °C acima da média. O prazo anterior acabava hoje.",
+   "angulo": "O aviso é o mais grave da escala. Tontura, confusão e desmaio pedem socorro pelo 192.",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/brasil/onda-de-calor-inmet-amplia-alerta-vermelho-para-15-estados-e-df",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Fim previsto do alerta de onda de calor, às 23h59.",
+    "url": "https://www.metropoles.com/brasil/onda-de-calor-inmet-amplia-alerta-vermelho-para-15-estados-e-df"
+   }
+  ],
+  "previa": "1-lb17df"
+ },
+ {
+  "endereco": "de-neves-a-venda-nova-a-passagem-vai-a-r-9-65",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "De Neves a Venda Nova, a passagem vai a R$ 9,65",
+   "resumo": "A linha 6110 sobe de R$ 8,95 para R$ 9,65 em 9 de janeiro. Nas linhas que vão a BH, como 6140, 6200, 6260, 6280, 6330, 6341 e 6400, a tarifa passa de R$ 11,25 para R$ 12,15.",
+   "angulo": "Quem vai e volta de BH 22 dias por mês gasta R$ 39,60 a mais, em cálculo do observatório.",
+   "fonte": "RibeiraoDasNeves.net",
+   "url": "https://ribeiraodasneves.net/35-noticias/cidade/12626-onibus-metropolitanos-de-ribeirao-das-neves-tem-reajuste-de-7-88-a-partir-de-9-de-janeiro",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-2huwqr"
  }
 ]
