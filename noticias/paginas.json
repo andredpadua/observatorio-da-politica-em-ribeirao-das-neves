@@ -421,12 +421,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Limpeza urbana é 67% do valor das compras publicadas pela Prefeitura",
-   "resumo": "Foram oito licitações de 10/11 a 30/12, com teto somado de R$ 18,9 milhões. A maior é a de cercamento, roçada e capina, de até R$ 12,7 milhões. Total e percentual são cálculo do observatório.",
+   "resumo": "Foram oito licitações de 11/11 a 31/12, com teto somado de R$ 18,9 milhões. A maior é a de cercamento, roçada e capina, de até R$ 12,7 milhões. Total e percentual são cálculo do observatório.",
    "porque": "Registro de preço é um limite: o gasto real aparece nos pedidos feitos ao longo do ano. Quatro processos não informam o valor.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18314609000109",
    "docs": [],
-   "data": "2026-12-30"
+   "data": "2026-12-31"
   },
   "fatos": [],
   "previa": "1-jdn7u2"
@@ -657,5 +657,37 @@
   "edicao_de": "2026-12-30",
   "fatos": [],
   "previa": "1-150rd3g"
+ },
+ {
+  "endereco": "copasa-manda-caminhao-pipa-a-fazenda-castro-e-ao-florenca",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Copasa manda caminhão-pipa à Fazenda Castro e ao Florença",
+   "resumo": "A empresa informou em 30/12 que também faz manobras na rede para levar água aos dois bairros. Na região, a promessa é de 200 litros por segundo a mais no sistema Vargem das Flores, sem data.",
+   "angulo": "O balanço não traz prazo para a água voltar ao normal em Neves. Anote dia e hora da falta e o protocolo do 115: isso sustenta a reclamação.",
+   "fonte": "Copasa",
+   "url": "https://news.copasa.com.br/com-producao-recorde-de-agua-tratada-copasa-intensifica-acoes-para-melhorar-o-abastecimento-na-grande-bh/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-inr7w6"
+ },
+ {
+  "endereco": "consumo-de-agua-fica-50-acima-do-normal-na-grande-bh",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Consumo de água fica 50% acima do normal na Grande BH",
+   "resumo": "Vargem das Flores e Rio Manso operam com 100% da capacidade. A Copasa culpa o calor, as festas e as férias, chama as falhas de pontuais e diz que os reservatórios estão cheios.",
+   "angulo": "Com reservatório cheio, falta produção e pressão na rede, não água. É investimento que a empresa precisa mostrar antes do próximo verão.",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7561506-uso-de-agua-na-grande-bh-tem-sido-em-media-50-acima-do-normal.html",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-g0kglo"
  }
 ]
