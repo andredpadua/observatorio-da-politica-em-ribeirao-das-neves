@@ -723,5 +723,37 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-5zdena"
+ },
+ {
+  "endereco": "copasa-da-datas-para-tres-obras-de-agua-em-neves",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Copasa dá datas para três obras de água em Neves",
+   "resumo": "A Adutora São Pedro deve começar em janeiro. O reforço do bombeamento no Jardim Verona está previsto para março, e a Adutora Alexandria, para julho. Com a ampliação do Reservatório Metropolitano, já pronta, as obras devem atender Metropolitano, Santa Cecília, São Pedro e Alexandria.",
+   "angulo": "Hoje (1º), em resposta ao Estado de Minas, a empresa ainda citou Neves entre as cidades com dificuldade de abastecimento. Ela não diz se março e julho são datas de começo ou de entrega.",
+   "fonte": "Copasa",
+   "url": "https://news.copasa.com.br/copasa-intensifica-acoes-para-melhorar-o-abastecimento-na-rmbh-e-preve-obras-em-areas-criticas-ao-longo-de-2027-2/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-surgta"
+ },
+ {
+  "endereco": "lei-preve-onibus-metropolitano-de-graca-aos-domingos",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Lei prevê ônibus metropolitano de graça aos domingos",
+   "resumo": "A Lei 26.146, assinada pelo governador Mateus Simões (PSD), vale para as linhas entre cidades da Grande BH, aos domingos e feriados nacionais. Também cria passe livre para estudantes da rede estadual e universitários de baixa renda que estudam em outro município.",
+   "angulo": "A passagem continua sendo cobrada, porque falta regulamentar a lei, e sobe em 9 de janeiro. As linhas que rodam só dentro de Neves, a R$ 7,50, ficam de fora.",
+   "fonte": "Diário do Transporte",
+   "url": "https://diariodotransporte.com.br/2026/12/31/minas-gerais-sanciona-tarifa-zero-aos-domingos-e-feriados-e-passe-livre-estudantil-nos-transportes-metropolitanos/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1w5u186"
  }
 ]
